@@ -2,7 +2,7 @@ services:
 
   mongo:
     build: ./mongo
-    image: revishop-mongo
+    image: ghcr.io/yonderus/revishop-mongo:1.0
     restart: unless-stopped
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:?Falta MONGO_USER en .env}
@@ -18,7 +18,7 @@ services:
 
   api:
     build: .
-    image: revishop-api
+    image: ghcr.io/yonderus/revishop-api:1.0
     restart: unless-stopped
     environment:
       NODE_ENV: production
