@@ -1,0 +1,28 @@
+[{
+	"_id": {
+		"$oid": "6b0f1aa26261e66d62e1148d"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5173"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"askerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"text": "¿Está completo?",
+	"answer": null,
+	"hiddenAt": null,
+	"hiddenBy": null,
+	"hiddenReason": null,
+	"deletedAt": null,
+	"createdAt": {
+		"$date": "2026-12-01T19:06:10.407Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:06:10.407Z"
+	},
+	"__v": 0
+}]
+

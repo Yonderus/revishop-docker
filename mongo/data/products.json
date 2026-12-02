@@ -1,0 +1,627 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5119"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5111"
+	},
+	"title": "iPhone 13 Pro",
+	"description": "Estado impecable, con caja original y cargador. Sin arañazos.",
+	"condition": "como_nuevo",
+	"basePrice": 600,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "disponible",
+	"variantsCount": 2,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "iphone-13-pro",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.963Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.972Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5123"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5115"
+	},
+	"title": "Chaqueta North Face Thermoball",
+	"description": "Usada dos temporadas, sin roturas. Color negro.",
+	"condition": "como_nuevo",
+	"basePrice": 85,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "disponible",
+	"variantsCount": 3,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "chaqueta-north-face-thermoball",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.976Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.984Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5130"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5107"
+	},
+	"title": "Bicicleta de montaña BTT 29 pulgadas",
+	"description": "Cuadro aluminio, 27 velocidades, frenos de disco hidráulicos.",
+	"condition": "bueno",
+	"basePrice": 320,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "bicicleta-de-montana-btt-29-pulgadas",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.985Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.988Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5137"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5103"
+	},
+	"title": "Mesa escritorio IKEA MALM",
+	"description": "140x65cm, color roble, en perfecto estado. Desmontada.",
+	"condition": "bueno",
+	"basePrice": 45,
+	"location": "Zaragoza",
+	"locationSlug": "zaragoza",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "mesa-escritorio-ikea-malm",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.989Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.992Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a513e"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a50ff"
+	},
+	"title": "PlayStation 5 Digital Edition",
+	"description": "Con 2 mandos y 3 juegos digitales. Funciona perfectamente.",
+	"condition": "bueno",
+	"basePrice": 380,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "playstation-5-digital-edition",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.993Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.996Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5145"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a50ff"
+	},
+	"title": "Cámara analógica telemétrica años 60",
+	"description": "Revisada y funcionando. Ideal para colección o para disparar carrete.",
+	"condition": "bueno",
+	"basePrice": 140,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "reservado",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "camara-analogica-telemetrica-anos-60",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.997Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.001Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a514f"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5113"
+	},
+	"title": "MacBook Air 13 pulgadas",
+	"description": "Batería al 82 %, teclado perfecto. Se entrega formateado.",
+	"condition": "aceptable",
+	"basePrice": 420,
+	"location": "Zaragoza",
+	"locationSlug": "zaragoza",
+	"status": "vendido",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "macbook-air-13-pulgadas",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.002Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.009Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a515c"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5117"
+	},
+	"title": "Raqueta de pádel Bullpadel Vertex",
+	"description": "Sin estrenar, con funda original.",
+	"condition": "nuevo",
+	"basePrice": 95,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "raqueta-de-padel-bullpadel-vertex",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.01Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.013Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5163"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5101"
+	},
+	"title": "Sudadera Adidas Originals",
+	"description": "Algodón grueso, lavada pocas veces. Sin bolitas ni manchas.",
+	"condition": "como_nuevo",
+	"basePrice": 30,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "disponible",
+	"variantsCount": 3,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "sudadera-adidas-originals",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.014Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.022Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5173"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5113"
+	},
+	"title": "Portátil Lenovo ThinkPad T14",
+	"description": "Procesador i5, SSD de 512 GB. Batería que aguanta una jornada.",
+	"condition": "bueno",
+	"basePrice": 380,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "disponible",
+	"variantsCount": 2,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "portatil-lenovo-thinkpad-t14",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.023Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.029Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5180"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5111"
+	},
+	"title": "Samsung Galaxy S21",
+	"description": "Pantalla sin arañazos, siempre con funda. Libre de operador.",
+	"condition": "bueno",
+	"basePrice": 260,
+	"location": "Bilbao",
+	"locationSlug": "bilbao",
+	"status": "disponible",
+	"variantsCount": 2,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "samsung-galaxy-s21",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.03Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.035Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a518a"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5103"
+	},
+	"title": "Sofá de dos plazas gris",
+	"description": "Tela lavable, 160 cm de ancho. Hay que recogerlo en Bilbao.",
+	"condition": "aceptable",
+	"basePrice": 150,
+	"location": "Bilbao",
+	"locationSlug": "bilbao",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "sofa-de-dos-plazas-gris",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.035Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.039Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5194"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5105"
+	},
+	"title": "Patines en línea Oxelo",
+	"description": "Talla 40, ruedas cambiadas hace un mes. Incluye protecciones.",
+	"condition": "bueno",
+	"basePrice": 40,
+	"location": "Zaragoza",
+	"locationSlug": "zaragoza",
+	"status": "vendido",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "patines-en-linea-oxelo",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.04Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:04:31.141Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a519b"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5109"
+	},
+	"title": "Trilogía El Señor de los Anillos",
+	"description": "Edición de bolsillo, los tres tomos. Lomos algo gastados.",
+	"condition": "aceptable",
+	"basePrice": 22,
+	"location": "Bilbao",
+	"locationSlug": "bilbao",
+	"status": "vendido",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "trilogia-el-senor-de-los-anillos",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.044Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.046Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51a2"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5103"
+	},
+	"title": "Despertador vintage de cuerda",
+	"description": "Funciona, pero el cristal tiene una marca. Pieza decorativa.",
+	"condition": "mejorable",
+	"basePrice": 18,
+	"location": "Zaragoza",
+	"locationSlug": "zaragoza",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "despertador-vintage-de-cuerda",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.047Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.051Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51ac"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5103"
+	},
+	"title": "Taza de cerámica coleccionable",
+	"description": "Edición ilustrada, nunca usada.",
+	"condition": "nuevo",
+	"basePrice": 12,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "taza-de-ceramica-coleccionable",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.052Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.056Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51b6"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a510b"
+	},
+	"title": "LEGO Star Wars Halcón Milenario",
+	"description": "Completo, con instrucciones. Caja algo gastada.",
+	"condition": "como_nuevo",
+	"basePrice": 110,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "reservado",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "lego-star-wars-halcon-milenario",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.057Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.059Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51bd"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5111"
+	},
+	"title": "iPhone SE 64GB",
+	"description": "Batería nueva. Retirado por el vendedor.",
+	"condition": "aceptable",
+	"basePrice": 90,
+	"location": "Madrid",
+	"locationSlug": "madrid",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-18T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"slug": "iphone-se-64gb",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.06Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.064Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51cb"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a510d"
+	},
+	"title": "Pack de auriculares, reloj y cartera",
+	"description": "Lote de accesorios en buen estado.",
+	"condition": "bueno",
+	"basePrice": 60,
+	"location": "Zaragoza",
+	"locationSlug": "zaragoza",
+	"status": "vendido",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-11T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"slug": "pack-de-auriculares-reloj-y-cartera",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.069Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.073Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51d9"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"categoryId": {
+		"$oid": "6b00595e81cf2355c82a5109"
+	},
+	"title": "Colección Harry Potter tapa dura",
+	"description": "Los 7 libros, edición Salamandra.",
+	"condition": "como_nuevo",
+	"basePrice": 70,
+	"location": "Valencia",
+	"locationSlug": "valencia",
+	"status": "disponible",
+	"variantsCount": 1,
+	"viewsCount": 0,
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-10-30T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"slug": "coleccion-harry-potter-tapa-dura",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.077Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.079Z"
+	},
+	"__v": 0
+}]
+

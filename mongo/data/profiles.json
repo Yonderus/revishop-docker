@@ -1,0 +1,117 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50e4"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50e1"
+	},
+	"location": "Valencia",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.935Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.935Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50e9"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"location": "Valencia",
+	"bio": "Vendo lo que ya no uso antes de que coja polvo.",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.938Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.938Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50ee"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"location": "Madrid",
+	"bio": "Electrónica y bicis revisadas.",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.94Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.94Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50f3"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"location": "Zaragoza",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.943Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.943Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50f8"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"location": "Bilbao",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.946Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.946Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50fd"
+	},
+	"userId": {
+		"$oid": "6b00595e81cf2355c82a50fa"
+	},
+	"location": "Sevilla",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.948Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.948Z"
+	},
+	"__v": 0
+}]
+

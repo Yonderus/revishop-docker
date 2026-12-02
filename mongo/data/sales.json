@@ -1,0 +1,45 @@
+[{
+	"_id": {
+		"$oid": "6b0f1a3f6261e66d62e112d1"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5194"
+	},
+	"variantId": {
+		"$oid": "6b00595f81cf2355c82a5197"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"buyerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"snapshot": {
+		"title": "Patines en línea Oxelo",
+		"slug": "patines-en-linea-oxelo",
+		"variantLabel": null,
+		"price": 40,
+		"imageUrl": null
+	},
+	"previousVariantStatus": "disponible",
+	"status": "confirmed",
+	"expiresAt": {
+		"$date": "2026-12-08T19:04:31.11Z"
+	},
+	"confirmedAt": {
+		"$date": "2026-12-01T19:05:15.414Z"
+	},
+	"reviewWindowEndsAt": {
+		"$date": "2026-12-04T19:05:15.414Z"
+	},
+	"closedAt": null,
+	"closeReason": null,
+	"createdAt": {
+		"$date": "2026-12-01T19:04:31.129Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:05:15.415Z"
+	},
+	"__v": 0
+}]
+

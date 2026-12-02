@@ -1,0 +1,517 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a514a"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a5145"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/250/800/600",
+	"alt": "Cámara analógica telemétrica sobre un piano",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "camara-analogica-telemetrica-sobre-un-piano",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5154"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a514f"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/0/800/600",
+	"alt": "MacBook Air sobre una mesa de madera",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "macbook-air-sobre-una-mesa-de-madera",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.006Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.006Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5157"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a514f"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"kind": "gallery",
+	"url": "https://picsum.photos/id/180/800/600",
+	"alt": "MacBook Air abierto junto a una libreta",
+	"order": 1,
+	"isPrimary": false,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "macbook-air-abierto-junto-a-una-libreta",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.008Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.008Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a516e"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a5163"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/1059/800/600",
+	"alt": "Sudadera doblada sobre una silla",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "sudadera-doblada-sobre-una-silla",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.02Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.02Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a517b"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a5173"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/2/800/600",
+	"alt": "Portátil abierto sobre un escritorio",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "portatil-abierto-sobre-un-escritorio",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.027Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.027Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a518f"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a518a"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/1080/800/600",
+	"alt": "Sofá gris en un salón luminoso",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "sofa-gris-en-un-salon-luminoso",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.038Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.038Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51a7"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a51a2"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/175/800/600",
+	"alt": "Despertador vintage de esfera blanca",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "despertador-vintage-de-esfera-blanca",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.05Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.05Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51b1"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a51ac"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/30/800/600",
+	"alt": "Taza de cerámica ilustrada",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "taza-de-ceramica-ilustrada",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.055Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.055Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51c2"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a51bd"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/160/800/600",
+	"alt": "iPhone SE sobre una mesa",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-18T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"slug": "iphone-se-sobre-una-mesa",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.063Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.067Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51d0"
+	},
+	"ownerType": "Product",
+	"ownerId": {
+		"$oid": "6b00595f81cf2355c82a51cb"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"kind": "cover",
+	"url": "https://picsum.photos/id/26/800/600",
+	"alt": "Auriculares, reloj, cartera y gafas sobre fondo gris",
+	"order": 0,
+	"isPrimary": true,
+	"width": 800,
+	"height": 600,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-11T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"slug": "auriculares-reloj-cartera-y-gafas-sobre-fondo-gris",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.072Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.075Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51e5"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50e4"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50e1"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/338/200/200",
+	"alt": "Avatar de Admin Revishop",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-admin-revishop",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.084Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.084Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51e9"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50e9"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/64/200/200",
+	"alt": "Avatar de Lucía Martín",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-lucia-martin",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.086Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.086Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51ed"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50ee"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/91/200/200",
+	"alt": "Avatar de Juan Pérez",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-juan-perez",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.088Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.088Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51f1"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50f3"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/1027/200/200",
+	"alt": "Avatar de Marta Gil",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-marta-gil",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.09Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.09Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51f5"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50f8"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/1005/200/200",
+	"alt": "Avatar de Carlos Ruiz",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-carlos-ruiz",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.092Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.092Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51f9"
+	},
+	"ownerType": "Profile",
+	"ownerId": {
+		"$oid": "6b00595e81cf2355c82a50fd"
+	},
+	"uploadedBy": {
+		"$oid": "6b00595e81cf2355c82a50fa"
+	},
+	"kind": "avatar",
+	"url": "https://picsum.photos/id/1012/200/200",
+	"alt": "Avatar de Pablo Sanz",
+	"order": 0,
+	"isPrimary": true,
+	"width": 200,
+	"height": 200,
+	"mimeType": "image/jpeg",
+	"status": "ready",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "avatar-de-pablo-sanz",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.094Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.094Z"
+	},
+	"__v": 0
+}]
+

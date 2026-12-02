@@ -1,0 +1,105 @@
+[{
+	"_id": {
+		"$oid": "6b0dbde4c73208f6f8f0d4b0"
+	},
+	"buyerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"saleIds": [],
+	"items": [
+		{
+			"variantId": {
+				"$oid": "6b00595f81cf2355c82a5183"
+			},
+			"productId": {
+				"$oid": "6b00595f81cf2355c82a5180"
+			},
+			"quantity": 1,
+			"unitPrice": 260,
+			"snapshot": {
+				"title": "Samsung Galaxy S21",
+				"slug": "samsung-galaxy-s21",
+				"variantLabel": "128 GB · Negro",
+				"imageUrl": null
+			}
+		}
+	],
+	"total": 260,
+	"totalItems": 1,
+	"message": "xczxcz",
+	"status": "pending",
+	"expiresAt": {
+		"$date": "2026-12-02T18:18:12.478Z"
+	},
+	"respondedAt": null,
+	"completedAt": null,
+	"closedAt": null,
+	"closeReason": null,
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-11-30T18:18:12.483Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T18:18:12.483Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f1a0b88b03563747e2e79"
+	},
+	"buyerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"sellerId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"saleIds": [
+		{
+			"$oid": "6b0f1a3f6261e66d62e112d1"
+		}
+	],
+	"items": [
+		{
+			"variantId": {
+				"$oid": "6b00595f81cf2355c82a5197"
+			},
+			"productId": {
+				"$oid": "6b00595f81cf2355c82a5194"
+			},
+			"quantity": 1,
+			"unitPrice": 40,
+			"snapshot": {
+				"title": "Patines en línea Oxelo",
+				"slug": "patines-en-linea-oxelo",
+				"variantLabel": null,
+				"imageUrl": null
+			}
+		}
+	],
+	"total": 40,
+	"totalItems": 1,
+	"message": "asdasd",
+	"status": "completed",
+	"expiresAt": {
+		"$date": "2026-12-08T19:04:22.384Z"
+	},
+	"respondedAt": {
+		"$date": "2026-12-01T19:04:22.384Z"
+	},
+	"completedAt": {
+		"$date": "2026-12-01T19:04:31.105Z"
+	},
+	"closedAt": null,
+	"closeReason": null,
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-12-01T19:03:39.373Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:04:31.142Z"
+	}
+}]
+

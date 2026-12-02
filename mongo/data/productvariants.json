@@ -1,0 +1,828 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a511c"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5119"
+	},
+	"sku": "IPHONE-13-PRO-128GB",
+	"slug": "iphone-13-pro-128-gb",
+	"options": [
+		{
+			"key": "capacidad",
+			"value": "128 GB"
+		}
+	],
+	"price": 600,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "capacidad:128 gb",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.966Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.966Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a511f"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5119"
+	},
+	"sku": "IPHONE-13-PRO-256GB",
+	"slug": "iphone-13-pro-256-gb",
+	"options": [
+		{
+			"key": "capacidad",
+			"value": "256 GB"
+		}
+	],
+	"price": 650,
+	"stock": 1,
+	"isDefault": false,
+	"order": 1,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "capacidad:256 gb",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.968Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.968Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5126"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5123"
+	},
+	"sku": "CHAQUETA-NORTH-FACE-THERMOBALL-S-NEGRO",
+	"slug": "chaqueta-north-face-thermoball-s-negro",
+	"options": [
+		{
+			"key": "talla",
+			"value": "S"
+		},
+		{
+			"key": "color",
+			"value": "Negro"
+		}
+	],
+	"price": 80,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "vendido",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:negro|talla:s",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.978Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.978Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5129"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5123"
+	},
+	"sku": "CHAQUETA-NORTH-FACE-THERMOBALL-M-NEGRO",
+	"slug": "chaqueta-north-face-thermoball-m-negro",
+	"options": [
+		{
+			"key": "talla",
+			"value": "M"
+		},
+		{
+			"key": "color",
+			"value": "Negro"
+		}
+	],
+	"price": null,
+	"stock": 1,
+	"isDefault": false,
+	"order": 1,
+	"status": "reservado",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:negro|talla:m",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.98Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.98Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a512c"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5123"
+	},
+	"sku": "CHAQUETA-NORTH-FACE-THERMOBALL-L-NEGRO",
+	"slug": "chaqueta-north-face-thermoball-l-negro",
+	"options": [
+		{
+			"key": "talla",
+			"value": "L"
+		},
+		{
+			"key": "color",
+			"value": "Negro"
+		}
+	],
+	"price": null,
+	"stock": 1,
+	"isDefault": false,
+	"order": 2,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:negro|talla:l",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.982Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.982Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5133"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5130"
+	},
+	"sku": "BICICLETA-DE-MONTANA-BTT-29-PULGADAS-DEF",
+	"slug": "bicicleta-de-montana-btt-29-pulgadas-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.987Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.987Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a513a"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5137"
+	},
+	"sku": "MESA-ESCRITORIO-IKEA-MALM-DEF",
+	"slug": "mesa-escritorio-ikea-malm-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.991Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.991Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5141"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a513e"
+	},
+	"sku": "PLAYSTATION-5-DIGITAL-EDITION-DEF",
+	"slug": "playstation-5-digital-edition-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.995Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.995Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5148"
+	},
+	"productId": {
+		"$oid": "6b00595e81cf2355c82a5145"
+	},
+	"sku": "CAMARA-ANALOGICA-TELEMETRICA-ANOS-60-DEF",
+	"slug": "camara-analogica-telemetrica-anos-60-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "reservado",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.998Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.998Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5152"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a514f"
+	},
+	"sku": "MACBOOK-AIR-13-PULGADAS-DEF",
+	"slug": "macbook-air-13-pulgadas-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "vendido",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.004Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.004Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a515f"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a515c"
+	},
+	"sku": "RAQUETA-DE-PADEL-BULLPADEL-VERTEX-DEF",
+	"slug": "raqueta-de-padel-bullpadel-vertex-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.011Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.011Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5166"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5163"
+	},
+	"sku": "SUDADERA-ADIDAS-ORIGINALS-S-AZUL",
+	"slug": "sudadera-adidas-originals-s-azul",
+	"options": [
+		{
+			"key": "talla",
+			"value": "S"
+		},
+		{
+			"key": "color",
+			"value": "Azul"
+		}
+	],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:azul|talla:s",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.016Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.016Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5169"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5163"
+	},
+	"sku": "SUDADERA-ADIDAS-ORIGINALS-M-AZUL",
+	"slug": "sudadera-adidas-originals-m-azul",
+	"options": [
+		{
+			"key": "talla",
+			"value": "M"
+		},
+		{
+			"key": "color",
+			"value": "Azul"
+		}
+	],
+	"price": null,
+	"stock": 1,
+	"isDefault": false,
+	"order": 1,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:azul|talla:m",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.017Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.017Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a516c"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5163"
+	},
+	"sku": "SUDADERA-ADIDAS-ORIGINALS-L-VERDE",
+	"slug": "sudadera-adidas-originals-l-verde",
+	"options": [
+		{
+			"key": "talla",
+			"value": "L"
+		},
+		{
+			"key": "color",
+			"value": "Verde"
+		}
+	],
+	"price": 25,
+	"stock": 1,
+	"isDefault": false,
+	"order": 2,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "color:verde|talla:l",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.019Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.019Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5176"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5173"
+	},
+	"sku": "PORTATIL-LENOVO-THINKPAD-T14-8GB",
+	"slug": "portatil-lenovo-thinkpad-t14-8-gb",
+	"options": [
+		{
+			"key": "memoria",
+			"value": "8 GB"
+		}
+	],
+	"price": 380,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "memoria:8 gb",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.024Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.024Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5179"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5173"
+	},
+	"sku": "PORTATIL-LENOVO-THINKPAD-T14-16GB",
+	"slug": "portatil-lenovo-thinkpad-t14-16-gb",
+	"options": [
+		{
+			"key": "memoria",
+			"value": "16 GB"
+		}
+	],
+	"price": 430,
+	"stock": 1,
+	"isDefault": false,
+	"order": 1,
+	"status": "reservado",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "memoria:16 gb",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.026Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.026Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5183"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5180"
+	},
+	"sku": "SAMSUNG-GALAXY-S21-128GB-NEGRO",
+	"slug": "samsung-galaxy-s21-128-gb-negro",
+	"options": [
+		{
+			"key": "capacidad",
+			"value": "128 GB"
+		},
+		{
+			"key": "color",
+			"value": "Negro"
+		}
+	],
+	"price": 260,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "capacidad:128 gb|color:negro",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.032Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.032Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5186"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5180"
+	},
+	"sku": "SAMSUNG-GALAXY-S21-256GB-PLATA",
+	"slug": "samsung-galaxy-s21-256-gb-plata",
+	"options": [
+		{
+			"key": "capacidad",
+			"value": "256 GB"
+		},
+		{
+			"key": "color",
+			"value": "Plata"
+		}
+	],
+	"price": 300,
+	"stock": 1,
+	"isDefault": false,
+	"order": 1,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "capacidad:256 gb|color:plata",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.033Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.033Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a518d"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a518a"
+	},
+	"sku": "SOFA-DE-DOS-PLAZAS-GRIS-DEF",
+	"slug": "sofa-de-dos-plazas-gris-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.037Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.037Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a5197"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a5194"
+	},
+	"sku": "PATINES-EN-LINEA-OXELO-DEF",
+	"slug": "patines-en-linea-oxelo-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "vendido",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.042Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:04:31.138Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a519e"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a519b"
+	},
+	"sku": "TRILOGIA-EL-SENOR-DE-LOS-ANILLOS-DEF",
+	"slug": "trilogia-el-senor-de-los-anillos-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "vendido",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.045Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.045Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51a5"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51a2"
+	},
+	"sku": "DESPERTADOR-VINTAGE-DE-CUERDA-DEF",
+	"slug": "despertador-vintage-de-cuerda-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.049Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.049Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51af"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51ac"
+	},
+	"sku": "TAZA-DE-CERAMICA-COLECCIONABLE-DEF",
+	"slug": "taza-de-ceramica-coleccionable-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.053Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.053Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51b9"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51b6"
+	},
+	"sku": "LEGO-STAR-WARS-HALCON-MILENARIO-DEF",
+	"slug": "lego-star-wars-halcon-milenario-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "reservado",
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.058Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.058Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51c0"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51bd"
+	},
+	"sku": "IPHONE-SE-64GB-DEF",
+	"slug": "iphone-se-64gb-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-18T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.061Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.066Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51ce"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51cb"
+	},
+	"sku": "PACK-DE-AURICULARES-RELOJ-Y-CARTERA-DEF",
+	"slug": "pack-de-auriculares-reloj-y-cartera-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "vendido",
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-11-11T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.071Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.075Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595f81cf2355c82a51dc"
+	},
+	"productId": {
+		"$oid": "6b00595f81cf2355c82a51d9"
+	},
+	"sku": "COLECCION-HARRY-POTTER-TAPA-DURA-DEF",
+	"slug": "coleccion-harry-potter-tapa-dura-default",
+	"options": [],
+	"price": null,
+	"stock": 1,
+	"isDefault": true,
+	"order": 0,
+	"status": "disponible",
+	"isActive": false,
+	"deletedAt": {
+		"$date": "2026-10-30T14:29:50.829Z"
+	},
+	"deletedBy": null,
+	"optionsKey": "default",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:51.078Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:51.081Z"
+	},
+	"__v": 0
+}]
+

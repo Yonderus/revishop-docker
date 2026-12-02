@@ -1,0 +1,81 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50db"
+	},
+	"name": "Administrador",
+	"description": "Gestión completa de la plataforma",
+	"permissions": [
+		"products:read",
+		"products:write",
+		"products:delete",
+		"products:restore",
+		"categories:manage",
+		"users:manage",
+		"roles:manage"
+	],
+	"isSystem": true,
+	"status": "active",
+	"isActive": true,
+	"slug": "admin",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.9Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.9Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50dd"
+	},
+	"name": "Moderador",
+	"description": "Revisa, retira y restaura anuncios",
+	"permissions": [
+		"products:read",
+		"products:write",
+		"products:delete",
+		"products:restore"
+	],
+	"isSystem": true,
+	"status": "active",
+	"isActive": true,
+	"slug": "moderator",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.904Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.904Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Usuario",
+	"description": "Compra y publica sus anuncios",
+	"permissions": [
+		"products:read",
+		"products:write",
+		"products:delete"
+	],
+	"isSystem": true,
+	"status": "active",
+	"isActive": true,
+	"slug": "user",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.905Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.905Z"
+	},
+	"__v": 0
+}]
+

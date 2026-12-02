@@ -1,0 +1,171 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50e1"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50db"
+	},
+	"name": "Admin Revishop",
+	"email": "admin@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "verified",
+	"lastLoginAt": null,
+	"emailVerifiedAt": {
+		"$date": "2026-11-20T14:29:50.929Z"
+	},
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "admin-revishop",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.933Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.933Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Lucía Martín",
+	"email": "lucia@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "verified",
+	"lastLoginAt": {
+		"$date": "2026-12-01T19:05:10.079Z"
+	},
+	"emailVerifiedAt": {
+		"$date": "2026-11-20T14:29:50.936Z"
+	},
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "lucia-martin",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.937Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:05:10.08Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50eb"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Juan Pérez",
+	"email": "juan@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "verified",
+	"lastLoginAt": null,
+	"emailVerifiedAt": {
+		"$date": "2026-11-20T14:29:50.939Z"
+	},
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "juan-perez",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.94Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.94Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Marta Gil",
+	"email": "marta@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "verified",
+	"lastLoginAt": {
+		"$date": "2026-12-01T19:04:12.936Z"
+	},
+	"emailVerifiedAt": {
+		"$date": "2026-11-20T14:29:50.941Z"
+	},
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "marta-gil",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.942Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:04:12.936Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50f5"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Carlos Ruiz",
+	"email": "carlos@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "verified",
+	"lastLoginAt": null,
+	"emailVerifiedAt": {
+		"$date": "2026-11-20T14:29:50.944Z"
+	},
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "carlos-ruiz",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.945Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.945Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50fa"
+	},
+	"roleId": {
+		"$oid": "6b00595e81cf2355c82a50df"
+	},
+	"name": "Pablo Sanz",
+	"email": "pablo@revishop.test",
+	"passwordHash": "$argon2id$v=19$m=19456,p=1,t=2$r2RNeXDcDaM9S3r584p8EQ$WUbIaNOr1fKjjB43TfYBJ9UO+jk2GRyFYN99uEe4G58",
+	"status": "suspended",
+	"lastLoginAt": null,
+	"emailVerifiedAt": null,
+	"tokensValidAfter": null,
+	"isActive": true,
+	"deletedAt": null,
+	"deletedBy": null,
+	"slug": "pablo-sanz",
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.947Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.947Z"
+	},
+	"__v": 0
+}]
+

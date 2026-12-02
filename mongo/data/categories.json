@@ -1,0 +1,347 @@
+[{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a50ff"
+	},
+	"parentId": null,
+	"name": "Electrónica",
+	"attributes": [
+		{
+			"key": "capacidad",
+			"label": "Capacidad",
+			"values": [
+				"64 GB",
+				"128 GB",
+				"256 GB",
+				"512 GB"
+			]
+		},
+		{
+			"key": "color",
+			"label": "Color",
+			"values": [
+				"Negro",
+				"Blanco",
+				"Plata",
+				"Azul"
+			]
+		}
+	],
+	"order": 1,
+	"status": "published",
+	"isActive": true,
+	"slug": "electronica",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.951Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.951Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5101"
+	},
+	"parentId": null,
+	"name": "Ropa",
+	"attributes": [
+		{
+			"key": "talla",
+			"label": "Talla",
+			"values": [
+				"XS",
+				"S",
+				"M",
+				"L",
+				"XL"
+			]
+		},
+		{
+			"key": "color",
+			"label": "Color",
+			"values": [
+				"Negro",
+				"Blanco",
+				"Azul",
+				"Rojo",
+				"Verde"
+			]
+		}
+	],
+	"order": 2,
+	"status": "published",
+	"isActive": true,
+	"slug": "ropa",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.952Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.952Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5103"
+	},
+	"parentId": null,
+	"name": "Hogar",
+	"order": 3,
+	"status": "published",
+	"isActive": true,
+	"slug": "hogar",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.953Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.953Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5105"
+	},
+	"parentId": null,
+	"name": "Deportes",
+	"order": 4,
+	"status": "published",
+	"isActive": true,
+	"slug": "deportes",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.954Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.954Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5107"
+	},
+	"parentId": null,
+	"name": "Vehículos",
+	"order": 5,
+	"status": "published",
+	"isActive": true,
+	"slug": "vehiculos",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.955Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.955Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5109"
+	},
+	"parentId": null,
+	"name": "Libros",
+	"order": 6,
+	"status": "published",
+	"isActive": true,
+	"slug": "libros",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.956Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.956Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a510b"
+	},
+	"parentId": null,
+	"name": "Juguetes",
+	"order": 7,
+	"status": "published",
+	"isActive": true,
+	"slug": "juguetes",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.957Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.957Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a510d"
+	},
+	"parentId": null,
+	"name": "Otros",
+	"order": 8,
+	"status": "published",
+	"isActive": true,
+	"slug": "otros",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.958Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.958Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a510f"
+	},
+	"parentId": null,
+	"name": "Instrumentos musicales",
+	"attributes": [
+		{
+			"key": "tipo",
+			"label": "Tipo",
+			"values": [
+				"Guitarra",
+				"Teclado",
+				"Batería",
+				"Viento"
+			]
+		}
+	],
+	"order": 9,
+	"status": "draft",
+	"isActive": true,
+	"slug": "instrumentos-musicales",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.959Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.959Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5111"
+	},
+	"parentId": {
+		"$oid": "6b00595e81cf2355c82a50ff"
+	},
+	"name": "Móviles",
+	"order": 1,
+	"status": "published",
+	"isActive": true,
+	"slug": "moviles",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.96Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.96Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5113"
+	},
+	"parentId": {
+		"$oid": "6b00595e81cf2355c82a50ff"
+	},
+	"name": "Ordenadores",
+	"attributes": [
+		{
+			"key": "memoria",
+			"label": "Memoria RAM",
+			"values": [
+				"8 GB",
+				"16 GB",
+				"32 GB"
+			]
+		}
+	],
+	"order": 2,
+	"status": "published",
+	"isActive": true,
+	"slug": "ordenadores",
+	"deletedAt": null,
+	"deletedBy": null,
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.961Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.961Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5115"
+	},
+	"parentId": {
+		"$oid": "6b00595e81cf2355c82a5101"
+	},
+	"name": "Chaquetas",
+	"order": 1,
+	"status": "published",
+	"isActive": true,
+	"slug": "chaquetas",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.961Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.961Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b00595e81cf2355c82a5117"
+	},
+	"parentId": {
+		"$oid": "6b00595e81cf2355c82a5105"
+	},
+	"name": "Pádel",
+	"order": 1,
+	"status": "published",
+	"isActive": true,
+	"slug": "padel",
+	"deletedAt": null,
+	"deletedBy": null,
+	"attributes": [],
+	"createdAt": {
+		"$date": "2026-11-20T14:29:50.962Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T14:29:50.962Z"
+	},
+	"__v": 0
+}]
+

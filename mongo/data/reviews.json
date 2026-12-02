@@ -1,0 +1,40 @@
+[{
+	"_id": {
+		"$oid": "6b0f1a736261e66d62e113eb"
+	},
+	"saleId": {
+		"$oid": "6b0f1a3f6261e66d62e112d1"
+	},
+	"reviewerId": {
+		"$oid": "6b00595e81cf2355c82a50e6"
+	},
+	"revieweeId": {
+		"$oid": "6b00595e81cf2355c82a50f0"
+	},
+	"revieweeRole": "seller",
+	"rating": 5,
+	"criteria": {
+		"asDescribed": 4,
+		"communication": 4,
+		"punctuality": 4
+	},
+	"comment": null,
+	"reply": null,
+	"snapshot": {
+		"productTitle": "Patines en línea Oxelo",
+		"productSlug": "patines-en-linea-oxelo"
+	},
+	"visibleAt": {
+		"$date": "2026-12-04T19:05:15.414Z"
+	},
+	"hiddenAt": null,
+	"hiddenReason": null,
+	"createdAt": {
+		"$date": "2026-12-01T19:05:23.085Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:05:23.085Z"
+	},
+	"__v": 0
+}]
+
